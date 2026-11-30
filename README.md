@@ -106,13 +106,15 @@
 ## 🏆 Featured Repositories
 
 <!--START_SECTION:top-repos-->
-| Repository | Description | Primary Language | Stars |
-| --- | --- | --- | --- |
-| [LifeDiary](https://github.com/baban9999ytr/LifeDiary) | First Full Release | **Java** |  8 |
-| [BiggestCarreerScraper](https://github.com/baban9999ytr/BiggestCarreerScraper) | No description provided. | **Python** |  0 |
-| [pythongeneraljobscraper](https://github.com/baban9999ytr/pythongeneraljobscraper) | No description provided. | **Python** |  0 |
-| [photo_template_studio](https://github.com/baban9999ytr/photo_template_studio) | No description provided. | **Python** |  0 |
-| [PythonLocalPhoneSpeechDownloader](https://github.com/baban9999ytr/PythonLocalPhoneSpeechDownloader) | No description provided. | **Python** |  0 |
+
+| Repository                                                                                           | Description              | Primary Language | Stars |
+| ---------------------------------------------------------------------------------------------------- | ------------------------ | ---------------- | ----- |
+| [LifeDiary](https://github.com/baban9999ytr/LifeDiary)                                               | First Full Release       | **Java**         | 8     |
+| [BiggestCarreerScraper](https://github.com/baban9999ytr/BiggestCarreerScraper)                       | No description provided. | **Python**       | 0     |
+| [pythongeneraljobscraper](https://github.com/baban9999ytr/pythongeneraljobscraper)                   | No description provided. | **Python**       | 0     |
+| [photo_template_studio](https://github.com/baban9999ytr/photo_template_studio)                       | No description provided. | **Python**       | 0     |
+| [PythonLocalPhoneSpeechDownloader](https://github.com/baban9999ytr/PythonLocalPhoneSpeechDownloader) | No description provided. | **Python**       | 0     |
+
 <!--END_SECTION:top-repos-->
 
 <br/>
